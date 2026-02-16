@@ -5,9 +5,11 @@ public class BookMySeatApplication {
 	public static void main(String[] args) throws InterruptedException {
 		
 		System.out.println("--------------BOOKING APPLICATION STARTED--------------------");
-		Theater theater = new Theater();
-		BookSeatsTask task1 = new BookSeatsTask(theater, 5);
-		BookSeatsTask task2 = new BookSeatsTask(theater, 7);
+		Theater theater1 = new Theater();
+		Theater theater2 = new Theater();
+		
+		BookSeatsTask task1 = new BookSeatsTask(theater1, 5);
+		BookSeatsTask task2 = new BookSeatsTask(theater2, 7);
 		
 		Thread t1 = new Thread(task1, "RAM-THREAD");
 		Thread t2 = new Thread(task2, "SHAM-THREAD");
